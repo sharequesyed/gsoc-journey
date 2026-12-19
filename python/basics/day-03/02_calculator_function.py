@@ -16,16 +16,16 @@ a = int(input("Enter the first number: "))
 b = int(input("Enter the second number: "))
 
 operation = input("Enter the operation to be used: ")
-if "1":
+if operation == "1":
     result = addition(a, b)
     print(result)
-elif "2":
+elif operation == "2":
     result = difference(a, b)
     print(result)
-elif "3":
+elif operation == "3":
     result = product(a, b)
     print(result)
-elif "4":
+elif operation == "4":
     if b != 0:
         result = division(a, b)
         print(result)

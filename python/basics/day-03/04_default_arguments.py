@@ -1,9 +1,9 @@
-def studentInfo(name, branch, college = "DIEMS"):
-    name = input("Enter your name")
-    branch = input("Enter your branch")
-    college = input("Enter your college ")
+def studentInfo(name, branch, college = "DIEMS"):  #default college msg will be DIEMS
+    print(name)
+    print(branch)
+    print(college)
     
 
-studentInfo("Shareque", "cse", "mit")
+studentInfo("Shareque", "CSE", "MIT")
 
-print(studentInfo["name"])
+

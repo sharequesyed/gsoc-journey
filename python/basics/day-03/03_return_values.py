@@ -1,14 +1,11 @@
 def avgNum(a,b,c):
-    sum = a + b +c
-    avg = sum / 3
-    print(avg)
+    total = a + b + c
+    avg = total / 3
     return avg
-    
-
-
 
 a =int(input("Enter first number: "))
 b=int(input("Enter second number: "))
 c=int(input("Enter third number: "))
 
-avgNum(a,b,c)
+result = avgNum(a,b,c)       #store the return result in variable 
+print("Average = ", result)  #print the stored value 
