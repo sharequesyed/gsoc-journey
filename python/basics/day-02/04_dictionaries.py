@@ -1,8 +1,8 @@
 student = {
-    "name" : "Shareuqe",
-    "age" : "18",
+    "name" : "Shareque",
+    "age" : 18,
     "branch" : "CSE",
-    "CGPA" : "8.9"
+    "CGPA" : 8.9
 }
 
 print(student["name"])

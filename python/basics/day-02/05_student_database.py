@@ -29,7 +29,7 @@ print("Student 3 = ",student3["name"])
 highest = student1
 if student2["marks"] > student1["marks"]:
     highest = student2
-if student3["marks"] > student2["marks"]:
+if student3["marks"] > highest["marks"]:
     highest = student3
 
 print("Highest marks is scored by", highest["name"], "having", highest["marks"], "marks")
