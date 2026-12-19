@@ -33,3 +33,7 @@ if student3["marks"] > highest["marks"]:
     highest = student3
 
 print("Highest marks is scored by", highest["name"], "having", highest["marks"], "marks")
+
+
+maxMarks = [student1["marks"], student2["marks"], student3["marks"]]
+print("max marks scored is ",max(maxMarks), "by", highest['name'] )
