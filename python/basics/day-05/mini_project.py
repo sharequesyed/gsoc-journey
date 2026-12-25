@@ -35,7 +35,7 @@ print("Highest:", highest)
 print("Lowest:", lowest)
 
 #now for searching a student 
-def search_student(students, search_name):
+def search_student(unique_students, search_name):
     for student in students:
         if student["name"].lower() == search_name.lower():
             return student
