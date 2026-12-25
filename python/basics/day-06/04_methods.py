@@ -43,6 +43,8 @@ print("\n-----My challenge-----")
 class BankAccount:
     bank_name = "SBI"
     def __init__(self, account_holder, balance):
+        if not self.is_valid_amount(balance):      
+            raise ValueError("Invalid amount")  #new concept
         self.account_holder = account_holder
         self.balance = balance
     def display_account(self):
@@ -54,22 +56,23 @@ class BankAccount:
         return amount > 0
     
     def deposit(self, amount):
-        if self.is_valid_amount(amount):
-            deposit_amount = self.balance + amount
-            self.balance = deposit_amount
-        else:
-            print("Invalid amount")
+        self.balance += amount
+        
 
     @classmethod
     def change_bank(cls, new_name):
         cls.bank_name = new_name
 
 
-account1 = BankAccount("Shareque", -9500000)
+account1 = BankAccount("Shareque", 9500000)
+account2 = BankAccount("Alia", 75000)
+
 account1.display_account()
-account1.deposit(1300)
+account1.deposit(2300)
 account1.display_account()
 print("\nAfter Bank change: ")
 BankAccount.change_bank("HDFC")
 account1.display_account()
-
+print(account2.balance)
+account1.bank_name = "HOI"
+print(account1.bank_name)
