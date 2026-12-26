@@ -23,7 +23,7 @@ employee1.employee_info()
 employee2.employee_info()
 employee3.employee_info()
 
-#changing the class variable
+#changing/overriding the class variable
 Employee.company = "Microsoft"
 print("\nAfter chaning the company in class variable: ")
 employee1.company = "Apple"         #attribute lookup and shadowing --> first the instance variable is checked and if attribute isn't found then class variable is used...
